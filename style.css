@@ -1,0 +1,638 @@
+
+/* =========================================
+   LEARNHUB - STUDENT LEARNING PLATFORM
+   Modern Responsive Design
+========================================= */
+
+
+/* 1. GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #f5f7fc;
+    color: #263247;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* 2. HEADER */
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 23px 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+header h1 span,
+footer h2 span {
+    color: #60a5fa;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+
+/* 3. NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 38px;
+
+    background: #2563eb;
+    padding: 15px 20px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fde047;
+    transform: translateY(-2px);
+}
+
+
+/* 4. WELCOME SECTION */
+
+.welcome {
+    background: linear-gradient(120deg, #172554, #1d4ed8);
+    color: white;
+    padding: 85px 25px;
+    text-align: center;
+}
+
+.welcome-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.welcome-tag,
+.section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.welcome-tag {
+    color: #bfdbfe;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 7px 13px;
+    border-radius: 20px;
+}
+
+.welcome h2 {
+    font-size: 43px;
+    line-height: 1.25;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.welcome h2 span {
+    color: #93c5fd;
+}
+
+.welcome p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: white;
+    color: #1d4ed8;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #dbeafe;
+    transform: translateY(-3px);
+}
+
+
+/* 5. MAIN GRID LAYOUT */
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
+    gap: 28px;
+
+    max-width: 1400px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+.content {
+    min-width: 0;
+}
+
+
+/* 6. CONTENT SECTIONS */
+
+.content section {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.content section h2 {
+    color: #172554;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    color: #64748b;
+    font-size: 14px;
+    margin: -10px 0 22px;
+}
+
+
+/* 7. COURSE CARDS */
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.course {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.course:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.12);
+}
+
+.course img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+    background: #e2e8f0;
+}
+
+.course-info {
+    padding: 17px;
+}
+
+.course-category {
+    display: inline-block;
+    color: #2563eb;
+    background: #eff6ff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+.course h3 {
+    color: #172554;
+    font-size: 17px;
+    margin: 12px 0 6px;
+}
+
+.course p {
+    color: #64748b;
+    font-size: 13px;
+    min-height: 65px;
+    margin-bottom: 15px;
+}
+
+.course a {
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.course a:hover {
+    color: #172554;
+}
+
+
+/* 8. LEARNING RESOURCES */
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.resource-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+.resource-item:hover {
+    background: #f8faff;
+    border-color: #93c5fd;
+    transform: translateX(5px);
+}
+
+.resource-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.html-icon {
+    background: #fff0e9;
+    color: #e34c26;
+}
+
+.css-icon {
+    background: #eaf2ff;
+    color: #264de4;
+}
+
+.python-icon {
+    background: #fff8dc;
+    color: #b58b00;
+}
+
+.resource-item h3 {
+    font-size: 14px;
+    color: #172554;
+}
+
+.resource-item p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.resource-arrow {
+    margin-left: auto;
+    color: #2563eb;
+    font-size: 22px;
+}
+
+
+/* 9. VIDEO TUTORIAL */
+
+.video-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #0f172a;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    background: #000;
+}
+
+.video-caption {
+    color: #64748b;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+
+/* 10. SIDEBAR */
+
+aside {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    height: fit-content;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.sidebar-section h2 {
+    color: #172554;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 25px 0;
+}
+
+
+/* ANNOUNCEMENTS */
+
+.announcement-list {
+    list-style: none;
+}
+
+.announcement-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #475569;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.announcement-dot {
+    width: 9px;
+    height: 9px;
+    background: #2563eb;
+    border-radius: 50%;
+    margin-top: 7px;
+    flex-shrink: 0;
+}
+
+
+/* STUDY TIPS */
+
+.tips-list {
+    padding-left: 22px;
+}
+
+.tips-list li {
+    color: #475569;
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding-left: 4px;
+}
+
+.tips-list li::marker {
+    color: #2563eb;
+    font-weight: 800;
+}
+
+
+/* STUDY IMAGE */
+
+.study-image {
+    margin: 25px 0;
+}
+
+.study-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.study-image figcaption {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    padding: 10px 0;
+}
+
+
+/* MOTIVATION BOX */
+
+.motivation-box {
+    background: #eff6ff;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+}
+
+.motivation-box h3 {
+    color: #1e40af;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.motivation-box p {
+    color: #475569;
+    font-size: 12px;
+}
+
+
+/* 11. FOOTER */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+footer > p {
+    color: #cbd5e1;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 22px 0;
+}
+
+.footer-links a {
+    color: #dbeafe;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #60a5fa;
+}
+
+footer .copyright {
+    border-top: 1px solid #334155;
+    padding-top: 18px;
+    margin-top: 15px;
+}
+
+
+/* 12. TABLET RESPONSIVE DESIGN */
+
+@media screen and (max-width: 1000px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* 13. MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 12px 20px;
+        padding: 13px 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .welcome {
+        padding: 60px 18px;
+    }
+
+    .welcome h2 {
+        font-size: 32px;
+    }
+
+    .welcome p {
+        font-size: 14px;
+    }
+
+    .layout {
+        padding: 22px 13px;
+        gap: 18px;
+    }
+
+    .content section {
+        padding: 19px;
+        margin-bottom: 18px;
+    }
+
+    .content section h2 {
+        font-size: 22px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course img {
+        height: 200px;
+    }
+
+    .course p {
+        min-height: auto;
+    }
+
+    aside {
+        padding: 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
+
+
+/* 14. SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 380px) {
+
+    .welcome h2 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 10px 14px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .content section {
+        padding: 15px;
+    }
+
+    .resource-item {
+        gap: 10px;
+        padding: 11px;
+    }
+
+}
